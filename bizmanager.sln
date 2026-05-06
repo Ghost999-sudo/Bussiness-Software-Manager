@@ -1,0 +1,29 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "bizmanager", "bizmanager", "{1C9F400A-0076-9C4C-1F2C-ADB4D5690D9C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BusinessManagerAPI", "bizmanager\BusinessManagerAPI\BusinessManagerAPI.csproj", "{CCAE588B-2A80-49AC-32C2-F9ED868569AD}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{CCAE588B-2A80-49AC-32C2-F9ED868569AD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CCAE588B-2A80-49AC-32C2-F9ED868569AD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CCAE588B-2A80-49AC-32C2-F9ED868569AD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CCAE588B-2A80-49AC-32C2-F9ED868569AD}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{CCAE588B-2A80-49AC-32C2-F9ED868569AD} = {1C9F400A-0076-9C4C-1F2C-ADB4D5690D9C}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {52CC7F3E-7E49-4E59-BBEB-E624A2638FE0}
+	EndGlobalSection
+EndGlobal

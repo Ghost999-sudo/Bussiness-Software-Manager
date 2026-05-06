@@ -1,0 +1,67 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    box-sizing: border-box;
+  }
+
+  body {
+    font-family: 'Sora', sans-serif;
+    background-color: #f8f9fa;
+    color: #1a1a1a;
+    margin: 0;
+    padding: 0;
+  }
+
+  ::-webkit-scrollbar {
+    width: 4px;
+    height: 4px;
+  }
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #d1d5db;
+    border-radius: 2px;
+  }
+}
+
+@layer components {
+  .card {
+    @apply bg-white rounded-2xl border border-gray-100 p-4;
+  }
+
+  .card-title {
+    @apply text-[11px] font-medium text-gray-400 uppercase tracking-widest mb-3;
+  }
+
+  .kpi-card {
+    @apply bg-white rounded-2xl border border-gray-100 p-4;
+  }
+
+  .btn-primary {
+    @apply bg-brand-400 text-white text-sm font-medium px-4 py-2 rounded-xl hover:bg-brand-600 transition-colors;
+  }
+
+  .btn-ghost {
+    @apply text-sm text-gray-500 px-3 py-2 rounded-xl hover:bg-gray-100 transition-colors;
+  }
+
+  .badge-matched {
+    @apply text-[10px] font-medium px-2 py-0.5 rounded bg-brand-50 text-brand-600;
+  }
+
+  .badge-unmatched {
+    @apply text-[10px] font-medium px-2 py-0.5 rounded bg-danger-50 text-danger-600;
+  }
+
+  .nav-item {
+    @apply flex items-center gap-2 px-4 py-2 text-[12.5px] text-gray-500 cursor-pointer hover:bg-gray-50 transition-colors;
+  }
+
+  .nav-item.active {
+    @apply text-gray-900 font-medium bg-gray-50 border-l-2 border-brand-400;
+  }
+}

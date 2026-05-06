@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "BXhFZAl852k=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\PC\\Downloads\\bizmanager\\bizmanager\\BusinessManagerAPI\\BusinessManagerAPI.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\PC\\.nuget\\packages\\openai\\2.2.0\\openai.2.2.0.nupkg.sha512",
+    "C:\\Users\\PC\\.nuget\\packages\\system.clientmodel\\1.4.2\\system.clientmodel.1.4.2.nupkg.sha512",
+    "C:\\Users\\PC\\.nuget\\packages\\system.memory.data\\6.0.1\\system.memory.data.6.0.1.nupkg.sha512"
+  ],
+  "logs": []
+}
